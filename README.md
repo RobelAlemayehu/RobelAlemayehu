@@ -16,6 +16,7 @@
 **Languages**
 
 ![JavaScript](https://skillicons.dev/icons?i=js)
+![Java](https://skillicons.dev/icons?i=java)
 ![TypeScript](https://skillicons.dev/icons?i=typescript)
 ![Go](https://skillicons.dev/icons?i=go)
 ![Python](https://skillicons.dev/icons?i=python)
