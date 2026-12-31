@@ -16,12 +16,11 @@
 **Languages**
 
 ![JavaScript](https://skillicons.dev/icons?i=js)
-![Java](https://skillicons.dev/icons?i=java)
 ![TypeScript](https://skillicons.dev/icons?i=typescript)
+![Java](https://skillicons.dev/icons?i=java)
 ![Go](https://skillicons.dev/icons?i=go)
 ![Python](https://skillicons.dev/icons?i=python)
 ![C++](https://skillicons.dev/icons?i=cpp)
-![Java](https://skillicons.dev/icons?i=java)
 ![Dart](https://skillicons.dev/icons?i=dart)
 ![Kotlin](https://skillicons.dev/icons?i=kotlin)
 ![PHP](https://skillicons.dev/icons?i=php)
@@ -39,7 +38,6 @@
 ![Laravel](https://skillicons.dev/icons?i=laravel)
 ![Spring](https://skillicons.dev/icons?i=spring)
 
-
 **Databases & Tools**
 
 ![MongoDB](https://skillicons.dev/icons?i=mongodb)
@@ -47,10 +45,10 @@
 ![Supabase](https://skillicons.dev/icons?i=supabase)
 ![Prisma](https://skillicons.dev/icons?i=prisma)
 ![Docker](https://skillicons.dev/icons?i=docker)
+![Kubernetes](https://skillicons.dev/icons?i=kubernetes)
 ![Git](https://skillicons.dev/icons?i=git)
 ![GitHub](https://skillicons.dev/icons?i=github)
 ![Postman](https://skillicons.dev/icons?i=postman)
-![kubernates](https://skillicons.dev/icons?i=kubernates)
 ![Figma](https://skillicons.dev/icons?i=figma)
 
 ---
@@ -69,13 +67,9 @@
 ## Competitive Programming
 
 <p>
-  <a href="https://leetcode.com/u/robel_al/">
-    <img src="https://img.shields.io/badge/LeetCode-robel__al-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
+  <a href="https://leetcode.com/u/robel_al/"><img src="https://img.shields.io/badge/LeetCode-robel__al-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   &nbsp;
-  <a href="https://codeforces.com/profile/robelalemayehu">
-    <img src="https://img.shields.io/badge/Codeforces-robelalemayehu-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
-  </a>
+  <a href="https://codeforces.com/profile/robelalemayehu"><img src="https://img.shields.io/badge/Codeforces-robelalemayehu-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 </p>
 
 DSA-first mindset for every solution.
@@ -95,13 +89,9 @@ DSA-first mindset for every solution.
 ## Connect With Me
 
 <p>
-  <a href="https://linkedin.com/in/robelalemayehugebreyohannes">
-    <img src="https://img.shields.io/badge/LinkedIn-robelalemayehu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://linkedin.com/in/robelalemayehugebreyohannes"><img src="https://img.shields.io/badge/LinkedIn-robelalemayehu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:robelalemayehu838@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-robelalemayehu838-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="mailto:robelalemayehu838@gmail.com"><img src="https://img.shields.io/badge/Gmail-robelalemayehu838-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 ---
